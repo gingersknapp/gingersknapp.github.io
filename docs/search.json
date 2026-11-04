@@ -1,12 +1,5 @@
 [
   {
-    "objectID": "posts/2026-11-04-test-blog/index.html",
-    "href": "posts/2026-11-04-test-blog/index.html",
-    "title": "Test Blog Post",
-    "section": "",
-    "text": "Here is where your blog post content begins….."
-  },
-  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
@@ -25,13 +18,6 @@
     "href": "posts.html",
     "title": "Blog",
     "section": "",
-    "text": "Test Blog Post\n\n\n\nQuarto\n\nR\n\nMEDS\n\nGeospatial\n\n\n\nA short description to appear on the listing page\n\n\n\nOlivia Knapp\n\n\nNov 4, 2026\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "posts/2026-11-04-test-blog/index.html#footnotes",
-    "href": "posts/2026-11-04-test-blog/index.html#footnotes",
-    "title": "Test Blog Post",
-    "section": "Footnotes",
-    "text": "Footnotes\n\n\nHere is the asssociated footnote text,↩︎\nHere is my inline footnote↩︎"
+    "text": "No matching items"
   }
 ]

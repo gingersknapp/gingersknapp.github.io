@@ -1,9 +1,11 @@
 {
-  "hash": "2fdf2b305624aea66340f358b95649d4",
+  "hash": "fd2bc3d10a5c2174f42fa2114b88a9f8",
   "result": {
     "engine": "knitr",
-    "markdown": "---\ntitle: \"Test Blog Post\"\ndescription: \"A short description to appear on the listing page\"\ndate: 11-04-2026\ncategories: [Quarto, R, MEDS, Geospatial]\nbibliography: references.bib\ncitation:\n    url: https://gingersknapp.github.io/posts/2026-11-04-test-blog/\n#image: ../media/headshot.avif\ndraft: false\n---\n\nHere is where your blog post content begins.....\n\n### Method 1 to add footnote\n\nI am going to insert a footnote here[^1]\n\n\n### Method 2 - Inline\n I am going to insert an inline foot note here ^[Here is my inline footnote].\n\n[^1]: Here is the asssociated footnote text,\n\n\n::: {.cell}\n\n```{.r .cell-code}\n# Read in data \n# Or visualize data\n```\n:::\n\n\nThis was explored in previous work[@csik2021].",
-    "supporting": [],
+    "markdown": "---\ntitle: \"Test Blog Post\"\ndescription: \"A short description to appear on the listing page\"\ndate: 11-04-2026\ncategories: [Quarto, R, MEDS, Geospatial]\nbibliography: references.bib\ncitation:\n    url: https://gingersknapp.github.io/posts/2026-11-04-test-blog/\n#image: ../media/headshot.avif\ndraft: true\n---\n\nHere is where your blog post content begins.....\n\n### Method 1 to add footnote\n\nI am going to insert a footnote here[^1]\n\n\n### Method 2 - Inline\n I am going to insert an inline foot note here ^[Here is my inline footnote].\n\n[^1]: Here is the asssociated footnote text,\n\n\n::: {.cell}\n\n```{.r .cell-code}\n# Read in data \n# Or visualize data\n```\n:::\n\n\nThis was explored in previous work[@csik2021].",
+    "supporting": [
+      "index_files"
+    ],
     "filters": [
       "rmarkdown/pagebreak.lua"
     ],

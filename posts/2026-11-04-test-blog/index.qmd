@@ -7,7 +7,7 @@ bibliography: references.bib
 citation:
     url: https://gingersknapp.github.io/posts/2026-11-04-test-blog/
 #image: ../media/headshot.avif
-draft: false
+draft: true
 ---
 
 Here is where your blog post content begins.....
