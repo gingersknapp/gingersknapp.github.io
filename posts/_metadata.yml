@@ -1,0 +1,12 @@
+# Rerender post only when source changes
+freeze: auto
+
+# Banner style type blocks
+title-block-banner: true
+
+# Authoer info applied to all posts
+author:
+    - name: Olivia Knapp
+      url: https://gingersknapp.github.io
+      affiliation: Master of Environmental Data Science Program at the Bren School
+      affilitaion-url: https://ucsb-meds.github.io/

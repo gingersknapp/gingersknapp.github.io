@@ -1,0 +1,19 @@
+/*-- scss:defaults --*/
+
+//Colors (define the palatte)
+$marigold: #c46f19;
+$cream: #f5e6c7;
+$darkgrey: #353333;
+$teal: #4d8a91;
+$white: #feffff;
+
+// Assign to Quarto Sass variables
+$navbar-bg: $marigold; // navbar
+$navbar-fg: $cream;
+$navbar-ul: $teal;
+$body-bg: $white;
+$body-color: $darkgrey;
+$footer-bg: $teal;
+
+
+/*-- scss:rules ---*/

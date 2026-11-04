@@ -9,16 +9,15 @@ website:
       - href: index.qmd
         text: Home
       - about.qmd
+      - posts.qmd 
       - href: resources.qmd
         text: Resources
-        
+  page-footer: 
+    left: 'Copyright 2026, Olivia Knapp'
 
 format:
   html:
-    theme: 
-      light: minty
-      dark: solar
-    css: styles.css
+    theme: styles.scss
     toc: true
     page-layout: full
 

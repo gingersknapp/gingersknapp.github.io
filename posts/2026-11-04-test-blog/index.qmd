@@ -1,0 +1,30 @@
+---
+title: "Test Blog Post"
+description: "A short description to appear on the listing page"
+date: 11-04-2026
+categories: [Quarto, R, MEDS, Geospatial]
+bibliography: references.bib
+citation:
+    url: https://gingersknapp.github.io/posts/2026-11-04-test-blog/
+#image: ../media/headshot.avif
+draft: false
+---
+
+Here is where your blog post content begins.....
+
+### Method 1 to add footnote
+
+I am going to insert a footnote here[^1]
+
+
+### Method 2 - Inline
+ I am going to insert an inline foot note here ^[Here is my inline footnote].
+
+[^1]: Here is the asssociated footnote text,
+
+```{r}
+# Read in data 
+# Or visualize data
+```
+
+This was explored in previous work[@csik2021].

@@ -1,10 +1,10 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Olivia Knapp",
+    "objectID": "posts/2026-11-04-test-blog/index.html",
+    "href": "posts/2026-11-04-test-blog/index.html",
+    "title": "Test Blog Post",
     "section": "",
-    "text": "Olivia Knapp is a master’s student of Environmental Data Science. She seeks to leverage ecological research and modeling to understand the interactions between plants, animals, water, and disturbance that shape California’s landscapes. When they’re not contemplating California’s oak savannahs and trade-networks pre European-contact or illustrating local flora and fauna, Olivia enjoys gardening and learning new crafting skills."
+    "text": "Here is where your blog post content begins….."
   },
   {
     "objectID": "about.html",
@@ -12,5 +12,26 @@
     "title": "About",
     "section": "",
     "text": "About this site"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Olivia Knapp",
+    "section": "",
+    "text": "Olivia Knapp is a master’s student of Environmental Data Science. She seeks to leverage ecological research and modeling to understand the interactions between plants, animals, water, and disturbance that shape California’s landscapes. When they’re not contemplating California’s oak savannahs and trade-networks pre European-contact or illustrating local flora and fauna, Olivia enjoys gardening and learning new crafting skills."
+  },
+  {
+    "objectID": "posts.html",
+    "href": "posts.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Test Blog Post\n\n\n\nQuarto\n\nR\n\nMEDS\n\nGeospatial\n\n\n\nA short description to appear on the listing page\n\n\n\nOlivia Knapp\n\n\nNov 4, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/2026-11-04-test-blog/index.html#footnotes",
+    "href": "posts/2026-11-04-test-blog/index.html#footnotes",
+    "title": "Test Blog Post",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nHere is the asssociated footnote text,↩︎\nHere is my inline footnote↩︎"
   }
 ]
