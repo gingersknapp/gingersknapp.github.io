@@ -7,11 +7,11 @@ bibliography: references.bib
 citation:
     url: https://gingersknapp.github.io/posts/eds223-final
 #image: ../media/headshot.avif
-draft: true
+draft: false
 ---
 ## What is Restorative Aquaculture?
 
-When we think of regenerative agriculture, we tend to think of things like cover cropping and rotational grazing.  We don't think about marine farming.  However, aquaculture has great potential for restoring degraded ecosystems and supporting at-risk species.  Spatial analysis has found that out of the nearly 50 million square kilometers of ocean suitable for restorative aquaculture, the United States has some of the highest opportunity for shellfish and seaweed cultivation while having low regional vulnerability and high climate mitigation opportunities[^7].  It is rife with opportunities to restore ocean habitats while providing effiecent food sources and billions in direct and indirect economic output.
+When we think of regenerative agriculture, we tend to think of things like cover cropping and rotational grazing.  We don't think about marine farming.  However, aquaculture has great potential for restoring degraded ecosystems and while providing resource-efficient foods.  Spatial analysis has found that out of the nearly 50 million square kilometers of ocean suitable for restorative aquaculture, the United States has some of the highest opportunity for shellfish and seaweed cultivation while having low regional vulnerability and high climate mitigation opportunities[^7].  It is rife with opportunities to restore ocean habitats while providing efficient food sources and billions in direct and indirect economic output.
 
 While spatial analysis has shown general suitability on a  global scale, finer scale spatial analysis is needed to identify species- and region-specific suitable habitats for economically and ecologically important species.  This analysis demonstrates how geospatial analysis using open-source and publically-available data can highlight areas suitable for restorative aquaculture off of the west coast of the continental United States.
 
