@@ -170,7 +170,7 @@ suitable_farming_locations('oyster', temp_min = 11, temp_max = 30, depth_min = 0
 Olympia oysters have an optimal temperature range of 11 to 30 degrees Celsius, and an optimal depth range of up to 70 meters [^5].  Considering both of these factors, this model indicates that the Central California has the greatest total area suitable for oyster farming, followed by Southern California and Washington.  Northern California is the least suited.  The majority of the suitable area in Central California lies in the San Francsisco and Monterey Bay areas, though appropriate locations can be found throughout much of the coastline.
 
 ### Giant Kelp and Bull Kelp
-```{r, message=FALSE, warning=FALSE}
+```{r, message=FALSE, warning=FALSE, fig.width = 10,}
 # Identify suitable farming locations for giant bladder kelp
 giant_kelp <- suitable_farming_locations('giant bladder kelp', temp_min = 3, temp_max = 18, depth_min = 2, depth_max = -30)
 
@@ -182,7 +182,7 @@ tmap_arrange(giant_kelp, bull_kelp)
 
 Both kelps thrive in low temperature, but at slightly varying depths.  Giant kelp have an optimal temperature range of 3 to 17 degrees Celsius, and an optimal depth range of up to 40 meters[^6]. Bull kelp have an optimal temperature range of 3 to 18 degrees Celsius, and an optimal depth range of up to 30 meters[^6].  The model suggests that Washington is the best suited for the faming of both, followed by Cental California. Northern California is the least suitable. The majority of Washington's coastline is suitable for farming both species, though the range of appropriate habitat is larger for bull kelp due to its greater depth tolerance. In Central California, suitable locations for both species are restricted primarily to the San Francisco Bay, though a portion of the Monterey bay is also suitable for bull kelp. Additionally, a greater area of Southern California is suitable for bull kelp than giant kelp, including down to the San Diego area. Washington may find giant kelp more suitable for aquaculture, but zones further south may find greater opportunity for bull kelp cultivation.
 
-## Limitations and Further Analysis
+## Additional Applications and Future Work
 
 This model does not exclusively apply commerically-significant species.  It can also assess the habitat ranges of at-risk species such as eelgrass and surfgrass, highlighting potential locations for conservation restoration.  Additionally, it can map ranges of pests and protective predators to suitable habitat locations, emphasizing areas where protective predators can be encouraged or where pests may pose a greater threat. For example, this model can further inform Olympia oyster aquaculture by highlighting areas where invasive whelks are likely to thrive, or finding suitable habitat that may overlap with habitat for protective cancerid crabs[^7].
 
