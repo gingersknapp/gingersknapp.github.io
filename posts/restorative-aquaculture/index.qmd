@@ -189,8 +189,6 @@ However, this analysis oversimplifies the habitat needs of species by only consi
 
 It is important to note that this method lacks any indication of high regenerative need areas. To optimize ecological benefits, this model must be paired with one that identifies degraded ecosystems. Such a method may compare historical species ranges to current ranges, then using this method to find suitable areas within those historic ranges that retain suitable environmental conditions. An additional method that assesses need for economic development can also be paired with this model to optimize social benefits of regenerative aquaculture.  Overall, this model illustrates how combining open-source data and analysis tools can create a reproducible model to identify suitable habitats that can be adapted to any input species' needed environmental conditions, facilitating regenerative aquaculture planning.
 
-## References
-
 [^1]: The Nature Conservancy. (2023). Restorative aquaculture for Nature and communities. TNC. https://www.nature.org/en-us/what-we-do/our-insights/perspectives/restorative-aquaculture-for-nature-and-communities/
 [^2]: Coral Reef Watch. (2018, August 1). Daily Global 5km Satellite Sea Surface Temperature Anomaly (Version 3.1). NOAA Coral Reef Watch Daily 5km satellite coral bleaching heat stress SST anomaly product (version 3.1). https://coralreefwatch.noaa.gov/product/5km/index_5km_ssta.php 
 [^3]: GEBCO Compilation Group (2022) GEBCO_2022 Grid (doi:10.5285/e0f0bb80-ab44-2739-e053-6c86abc0289c)
