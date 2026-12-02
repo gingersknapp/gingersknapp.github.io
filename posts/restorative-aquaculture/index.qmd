@@ -6,6 +6,7 @@ categories: [R, MEDS, Geospatial, Agriculture, Restoration]
 citation:
     url: https://gingersknapp.github.io/posts/regenerative-aquaculture
 image: https://images.squarespace-cdn.com/content/v1/532df6e5e4b0bd8ef034de09/4ab09a54-8913-4219-a144-1f8c4a36a4fa/PSF+images-3.jpg
+github: https://github.com/gingersknapp/regenerative-aquaculture-locations
 draft: false
 ---
 
