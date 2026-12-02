@@ -170,7 +170,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
                 <div class="quarto-category">R</div>
                 <div class="quarto-category">MEDS</div>
                 <div class="quarto-category">Geospatial</div>
-                <div class="quarto-category">Restorative Agriculture</div>
+                <div class="quarto-category">Regenerative Agriculture</div>
               </div>
                   </div>
   </div>
@@ -233,23 +233,26 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <section id="what-is-regenerative-aquaculture" class="level2">
 <h2 class="anchored" data-anchor-id="what-is-regenerative-aquaculture">What is Regenerative Aquaculture?</h2>
-<p>When we think of regenerative agriculture, we tend to think of things like cover cropping and rotational grazing. We don’t think about marine farming. However, aquaculture has great potential for restoring degraded ecosystems and while providing resource-efficient foods. Spatial analysis has found that out of the nearly 50 million square kilometers of ocean suitable for restorative aquaculture, the United States has some of the highest opportunity for shellfish and seaweed cultivation while having low regional vulnerability and high climate mitigation opportunities<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a>. It is rife with opportunities to restore ocean habitats while providing efficient food sources and billions in direct and indirect economic output.</p>
-<p>While spatial analysis has shown general suitability on a global scale, finer scale spatial analysis is needed to identify species- and region-specific suitable habitats for economically and ecologically important species. This analysis demonstrates how geospatial analysis using open-source and publically-available data can highlight areas suitable for restorative aquaculture off of the west coast of the continental United States.</p>
+<p>When we think of regenerative agriculture, we tend to think of things like cover cropping and rotational grazing. We don’t usually think about marine farming. However, carefully planned and managed aquaculture can restore degraded marine ecosystems while providing resource-efficient foods. Spatial analysis has found that out of the nearly 50 million square kilometers of ocean suitable for restorative aquaculture, the United States has some of the highest opportunity for shellfish and seaweed cultivation while having low regional vulnerability and high climate mitigation opportunities<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a>. It is rife with stable, ideal opportunities to restore ocean habitats while providing efficient food sources and billions in direct and indirect economic output.</p>
+<p>While spatial analysis has shown general suitability on a global scale, finer scale spatial analysis can identify species- and region-specific suitable habitats for economically and ecologically important species. This analysis demonstrates how geospatial analysis using open-source and publically-available data and analysis tools can highlight areas suitable for restorative aquaculture off of the west coast of the continental United States.</p>
 </section>
 <section id="two-case-studies-oysters-and-kelp" class="level2">
 <h2 class="anchored" data-anchor-id="two-case-studies-oysters-and-kelp">Two case studies: Oysters and Kelp</h2>
-<p>Olympia oysters and various large brown kelp provide excellent opportunities for restorative aquaculture. Both provide habitat for many fish and a enormous diversity of invertabrates, food and safety for charismatic and endangered animals like sea otters and shorebirds, and coastal protection from strong waves and tides. From an economic perspective, both are some of the most resource-efficicent food sources, requiring near-zero input of feed, freshwater, or land and creating very little carbon emissions <a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a>. Oysters are directly-consumable and their shells can be used for soil amendment and construction material. Kelp such as bull kelp and giant bladder kelp is used in a variety of products from dietary supplements to salad dressings to lotions to paint, and as organic fertilizer. Both have diverse economic value and foundational ecological value.</p>
-<p>This analysis examines which Exclusive Economic Zones (EEZ) on the United States’ West Coast are best suited for marine aquaculture of oysters and two species of large brown kelp. Location suitability is determined based on the species’ optimal range of sea surface temperature (SST) and depth.</p>
+<p>Farming of Olympia oysters and various large brown kelp provide excellent opportunities for restorative aquaculture. Both provide habitat for an enormous diversity of fish and invertabrates, food and safety for iconic, at-risk animals like sea otters and shorebirds, and coastal protection from strong waves and tides. From an economic perspective, both are some of the most resource-efficicent food sources, requiring near-zero input of feed, freshwater, or land and creating very little carbon emissions <a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a>. Oysters are directly-consumable and their shells can be used for soil amendment and construction material. Kelp like bull kelp and giant bladder kelp is used in a variety of products from dietary supplements to salad dressings to lotions to paint, and as organic fertilizer. Both have diverse economic value and foundational ecological value.</p>
+<p>This analysis examines which Exclusive Economic Zones (EEZ) on the United States’ West Coast are best suited for marine aquaculture of Olympia oysters and two species of large brown kelp: giant kelp and bull kelp. Location suitability is determined based on the species’ optimal range of sea surface temperature (SST) and depth.</p>
 </section>
 <section id="the-data" class="level2">
 <h2 class="anchored" data-anchor-id="the-data">The Data</h2>
-<p>Sea surface temperatures used in this analysis are obtained as raster files from NOAA’s 5km Daily Global Satellite Sea Surface Temperature Anomaly v3.1. Measurements are averaged over four years between 2008 and 2012<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a>. Bathymetry (depth)measurements are taken from the General Bathymetric Chart of the Oceans (GEBCO)<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a>. Both data source files cover the west coast of the United States and corresponding state Exclusive Economic Zones, sharing the same coordinate referece systems, resolutions, and extents. Boundaries of Exclusive Economic Zones are designated based on Marineregions.org<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a>.</p>
+<p>Sea surface temperatures used in this analysis are obtained as raster files from NOAA’s 5km Daily Global Satellite Sea Surface Temperature Anomaly v3.1. Measurements are taken at a 5km resolution and averaged over four years between 2008 and 2012<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a>. Bathymetry (depth) measurements are taken from the General Bathymetric Chart of the Oceans (GEBCO)<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a>. Resolution of depth measurements is matched to the 5 km resolution of sea surface temperatures using bilinear resampling. Both data source files cover the west coast of the United States and corresponding state Exclusive Economic Zones, sharing the same extents and coordinate referece systems of EPSG: 4326. Boundaries of Exclusive Economic Zones are designated based on Marineregions.org<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a>.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co">#|label: Process data </span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="co">#|message: false</span></span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="co">#|code-fold: true </span></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Load Packages</span></span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(terra) <span class="co"># raster handling</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="co">#|echo: false</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="co">#|results: false</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co">#|code-fold: true </span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Load Packages</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(terra) <span class="co"># raster handling</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stderr">
 <pre><code>terra 1.9.50</code></pre>
 </div>
@@ -308,120 +311,127 @@ Geodetic CRS:  WGS 84</code></pre>
 <span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">same.crs</span>(sst_2008, sst_2010)<span class="sc">&amp;</span></span>
 <span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>    <span class="fu">same.crs</span>(sst_2008, sst_2011)<span class="sc">&amp;</span></span>
 <span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">same.crs</span>(sst_2008, sst_2012)){</span>
-<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>    <span class="fu">return</span>(<span class="fu">invisible</span>(<span class="cn">NULL</span>))</span>
-<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>} <span class="cf">else</span>{</span>
-<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>    <span class="fu">warning</span>(<span class="st">"CRS do not match. Transform before joining"</span>)}</span>
-<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a><span class="co"># Combine sst files, take 4-year mean, and convert to celsius</span></span>
-<span id="cb12-11"><a href="#cb12-11" aria-hidden="true" tabindex="-1"></a>sst_mean_c <span class="ot">&lt;-</span> <span class="fu">c</span>(sst_2008, sst_2009, sst_2010, sst_2011, sst_2012) <span class="sc">|&gt;</span> </span>
-<span id="cb12-12"><a href="#cb12-12" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mean</span>(<span class="at">na.rm =</span> <span class="cn">TRUE</span>) <span class="sc">-</span> <span class="fl">273.15</span></span>
-<span id="cb12-13"><a href="#cb12-13" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-14"><a href="#cb12-14" aria-hidden="true" tabindex="-1"></a><span class="co">#Adjust the crs of the depth raster to match the crs of the sst raster</span></span>
-<span id="cb12-15"><a href="#cb12-15" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (<span class="fu">crs</span>(sst_mean_c) <span class="sc">==</span> <span class="fu">crs</span>(depth)){</span>
-<span id="cb12-16"><a href="#cb12-16" aria-hidden="true" tabindex="-1"></a>    <span class="fu">return</span>(<span class="fu">invisible</span>(<span class="cn">NULL</span>))</span>
-<span id="cb12-17"><a href="#cb12-17" aria-hidden="true" tabindex="-1"></a>}<span class="cf">else</span>{</span>
-<span id="cb12-18"><a href="#cb12-18" aria-hidden="true" tabindex="-1"></a>    <span class="fu">crs</span>(depth) <span class="ot">&lt;-</span> <span class="fu">crs</span> (sst_mean_c)}</span>
-<span id="cb12-19"><a href="#cb12-19" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-20"><a href="#cb12-20" aria-hidden="true" tabindex="-1"></a><span class="co">#Resample the depth data to match the resolution of the SST and crop to match the extent of SST</span></span>
-<span id="cb12-21"><a href="#cb12-21" aria-hidden="true" tabindex="-1"></a>depth_cropped <span class="ot">&lt;-</span> <span class="fu">resample</span>(depth, sst_mean_c, <span class="at">method =</span> <span class="st">"bilinear"</span>) <span class="sc">|&gt;</span> </span>
-<span id="cb12-22"><a href="#cb12-22" aria-hidden="true" tabindex="-1"></a>                    <span class="fu">crop</span>(sst_mean_c)</span>
-<span id="cb12-23"><a href="#cb12-23" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-24"><a href="#cb12-24" aria-hidden="true" tabindex="-1"></a><span class="co">#Confirm crs, resolutions and extents match</span></span>
-<span id="cb12-25"><a href="#cb12-25" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span>(<span class="fu">same.crs</span>(sst_mean_c, depth_cropped)){</span>
-<span id="cb12-26"><a href="#cb12-26" aria-hidden="true" tabindex="-1"></a>    <span class="fu">return</span>(<span class="fu">invisible</span>(<span class="cn">NULL</span>))</span>
-<span id="cb12-27"><a href="#cb12-27" aria-hidden="true" tabindex="-1"></a>} <span class="cf">else</span> {</span>
-<span id="cb12-28"><a href="#cb12-28" aria-hidden="true" tabindex="-1"></a>    <span class="fu">warning</span>(<span class="st">"depth and sst raster crs do not match"</span>)}</span>
-<span id="cb12-29"><a href="#cb12-29" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span>(<span class="fu">ext</span>(depth_cropped) <span class="sc">==</span> <span class="fu">ext</span>(sst_mean_c)){</span>
-<span id="cb12-30"><a href="#cb12-30" aria-hidden="true" tabindex="-1"></a>    <span class="fu">return</span>(<span class="fu">invisible</span>(<span class="cn">NULL</span>))</span>
-<span id="cb12-31"><a href="#cb12-31" aria-hidden="true" tabindex="-1"></a>} <span class="cf">else</span> {</span>
-<span id="cb12-32"><a href="#cb12-32" aria-hidden="true" tabindex="-1"></a>    <span class="fu">warning</span>(<span class="st">"depth and sst raster extents do not match"</span>)}</span>
-<span id="cb12-33"><a href="#cb12-33" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-34"><a href="#cb12-34" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span>(<span class="fu">mean</span>(<span class="fu">res</span>(depth_cropped) <span class="sc">==</span> <span class="fu">res</span>(sst_mean_c)) <span class="sc">==</span> <span class="dv">1</span>) {</span>
-<span id="cb12-35"><a href="#cb12-35" aria-hidden="true" tabindex="-1"></a>    <span class="fu">return</span>(<span class="fu">invisible</span>(<span class="cn">NULL</span>)) </span>
-<span id="cb12-36"><a href="#cb12-36" aria-hidden="true" tabindex="-1"></a>} <span class="cf">else</span> {</span>
-<span id="cb12-37"><a href="#cb12-37" aria-hidden="true" tabindex="-1"></a>    <span class="fu">warning</span>(<span class="st">"depth and sst raster resolutions do not match"</span>)}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>} <span class="cf">else</span>{</span>
+<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>    <span class="fu">warning</span>(<span class="st">"CRS do not match. Transform before joining"</span>)}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>NULL</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Combine sst files, take 4-year mean, and convert to celsius</span></span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>sst_mean_c <span class="ot">&lt;-</span> <span class="fu">c</span>(sst_2008, sst_2009, sst_2010, sst_2011, sst_2012) <span class="sc">|&gt;</span> </span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mean</span>(<span class="at">na.rm =</span> <span class="cn">TRUE</span>) <span class="sc">-</span> <span class="fl">273.15</span></span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a><span class="co">#Adjust the crs of the depth raster to match the crs of the sst raster</span></span>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (<span class="fu">crs</span>(sst_mean_c) <span class="sc">==</span> <span class="fu">crs</span>(depth)){</span>
+<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>}<span class="cf">else</span>{</span>
+<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>    <span class="fu">crs</span>(depth) <span class="ot">&lt;-</span> <span class="fu">crs</span> (sst_mean_c)}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>NULL</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="co">#Resample the depth data to match the resolution of the SST and crop to match the extent of SST</span></span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>depth_cropped <span class="ot">&lt;-</span> <span class="fu">resample</span>(depth, sst_mean_c, <span class="at">method =</span> <span class="st">"bilinear"</span>) <span class="sc">|&gt;</span> </span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>                    <span class="fu">crop</span>(sst_mean_c)</span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a><span class="co">#Confirm crs, resolutions and extents match</span></span>
+<span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span>(<span class="fu">same.crs</span>(sst_mean_c, depth_cropped)){</span>
+<span id="cb16-7"><a href="#cb16-7" aria-hidden="true" tabindex="-1"></a>} <span class="cf">else</span> {</span>
+<span id="cb16-8"><a href="#cb16-8" aria-hidden="true" tabindex="-1"></a>    <span class="fu">warning</span>(<span class="st">"depth and sst raster crs do not match"</span>)}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>NULL</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span>(<span class="fu">ext</span>(depth_cropped) <span class="sc">==</span> <span class="fu">ext</span>(sst_mean_c)){</span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>} <span class="cf">else</span> {</span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">warning</span>(<span class="st">"depth and sst raster extents do not match"</span>)}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>NULL</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span>(<span class="fu">mean</span>(<span class="fu">res</span>(depth_cropped) <span class="sc">==</span> <span class="fu">res</span>(sst_mean_c)) <span class="sc">==</span> <span class="dv">1</span>) { </span>
+<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a>} <span class="cf">else</span> {</span>
+<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">warning</span>(<span class="st">"depth and sst raster resolutions do not match"</span>)}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>NULL</code></pre>
+</div>
 </div>
 </section>
 <section id="finding-suitable-locations" class="level2">
 <h2 class="anchored" data-anchor-id="finding-suitable-locations">Finding Suitable Locations</h2>
-<p>The following function can be used to identify suitable locations for marine aquaculture of a given species and their temperature and depth range. It relies on the previously-processed remotely-sensed data to provide a map of exclusive economic zones of the west coast of the continental United States, shaded by total area suitable for farming the given species. Precise locations within zones with appropriate habitats for farming are indicated in red.</p>
+<p>The following function can be used to identify suitable locations for marine aquaculture a species’ temperature and depth range. It provides a map of exclusive economic zones of the west coast of the continental United States shaded by total area suitable for farming the given species. Precise locations within zones with appropriate habitats for farming are indicated in red.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Create a function to map suitable locations for farming given a species, </span></span>
-<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>suitable_farming_locations <span class="ot">&lt;-</span> <span class="cf">function</span>(species, temp_min, temp_max, depth_min, depth_max) {</span>
-<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (depth_max <span class="sc">&gt;</span> <span class="dv">0</span>) {</span>
-<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>        <span class="fu">warning</span> (<span class="st">"Depths expected as negative values or 0"</span>)}</span>
-<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Categorize suitable temperatures</span></span>
-<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a>    sst_rcl <span class="ot">&lt;-</span> <span class="fu">matrix</span>(<span class="fu">c</span>(</span>
-<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a>       <span class="sc">-</span><span class="cn">Inf</span>, temp_min, <span class="dv">0</span>,</span>
-<span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a>        temp_min, temp_max, <span class="dv">1</span>,</span>
-<span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a>        temp_max, <span class="cn">Inf</span>, <span class="dv">0</span></span>
-<span id="cb13-11"><a href="#cb13-11" aria-hidden="true" tabindex="-1"></a>    ), <span class="at">ncol =</span> <span class="dv">3</span>, <span class="at">byrow =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb13-12"><a href="#cb13-12" aria-hidden="true" tabindex="-1"></a>    sst_zones <span class="ot">&lt;-</span> <span class="fu">classify</span>(sst_mean_c, <span class="at">rcl =</span> sst_rcl)</span>
-<span id="cb13-13"><a href="#cb13-13" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Categorize suitable depths</span></span>
-<span id="cb13-14"><a href="#cb13-14" aria-hidden="true" tabindex="-1"></a>    depth_rcl <span class="ot">&lt;-</span> <span class="fu">matrix</span>(<span class="fu">c</span>(</span>
-<span id="cb13-15"><a href="#cb13-15" aria-hidden="true" tabindex="-1"></a>        <span class="sc">-</span><span class="cn">Inf</span>, depth_max, <span class="dv">0</span>,</span>
-<span id="cb13-16"><a href="#cb13-16" aria-hidden="true" tabindex="-1"></a>        depth_max, depth_min, <span class="dv">1</span>,</span>
-<span id="cb13-17"><a href="#cb13-17" aria-hidden="true" tabindex="-1"></a>        depth_min, <span class="cn">Inf</span>, <span class="dv">0</span></span>
-<span id="cb13-18"><a href="#cb13-18" aria-hidden="true" tabindex="-1"></a>    ), <span class="at">ncol =</span><span class="dv">3</span>, <span class="at">byrow =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb13-19"><a href="#cb13-19" aria-hidden="true" tabindex="-1"></a>    depth_zones <span class="ot">&lt;-</span> <span class="fu">classify</span>(depth_cropped, <span class="at">rcl =</span> depth_rcl)</span>
-<span id="cb13-20"><a href="#cb13-20" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb13-21"><a href="#cb13-21" aria-hidden="true" tabindex="-1"></a>    <span class="co">#Create a mask to identify suitable farming areas</span></span>
-<span id="cb13-22"><a href="#cb13-22" aria-hidden="true" tabindex="-1"></a>    suitable <span class="ot">&lt;-</span> <span class="fu">c</span>(sst_zones, depth_zones) <span class="sc">|&gt;</span> <span class="fu">lapp</span>(<span class="at">fun =</span> <span class="cf">function</span>(sst, depth) sst<span class="sc">*</span>depth)</span>
-<span id="cb13-23"><a href="#cb13-23" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb13-24"><a href="#cb13-24" aria-hidden="true" tabindex="-1"></a>    suitable_zones_mask <span class="ot">&lt;-</span> <span class="fu">cellSize</span>(suitable, <span class="at">unit =</span> <span class="st">'km'</span>, <span class="at">mask =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span> </span>
-<span id="cb13-25"><a href="#cb13-25" aria-hidden="true" tabindex="-1"></a>        <span class="fu">mask</span>(suitable, <span class="at">maskvalues =</span> <span class="dv">0</span>)</span>
-<span id="cb13-26"><a href="#cb13-26" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb13-27"><a href="#cb13-27" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Make the crs of EEZ locations match crs of suitable locations</span></span>
-<span id="cb13-28"><a href="#cb13-28" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">crs</span>(wc_regions) <span class="sc">!=</span> <span class="fu">crs</span>(suitable)){</span>
-<span id="cb13-29"><a href="#cb13-29" aria-hidden="true" tabindex="-1"></a>         sf<span class="sc">::</span><span class="fu">st_crs</span>(wc_regions) <span class="ot">&lt;-</span> terra<span class="sc">::</span><span class="fu">crs</span>(suitable)</span>
-<span id="cb13-30"><a href="#cb13-30" aria-hidden="true" tabindex="-1"></a>    }</span>
-<span id="cb13-31"><a href="#cb13-31" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb13-32"><a href="#cb13-32" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Convert EEZ location data into a raster</span></span>
-<span id="cb13-33"><a href="#cb13-33" aria-hidden="true" tabindex="-1"></a>    eez_suitable <span class="ot">&lt;-</span> <span class="fu">rasterize</span>(wc_regions, suitable, <span class="at">field =</span> <span class="st">'rgn_id'</span>)</span>
-<span id="cb13-34"><a href="#cb13-34" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb13-35"><a href="#cb13-35" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Calculate total area covered by suitable locations</span></span>
-<span id="cb13-36"><a href="#cb13-36" aria-hidden="true" tabindex="-1"></a>    eez_suitable_areas <span class="ot">&lt;-</span> <span class="fu">zonal</span>(suitable_zones_mask, eez_suitable, <span class="at">fun =</span> <span class="st">"sum"</span>, <span class="at">na.rm =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span> </span>
-<span id="cb13-37"><a href="#cb13-37" aria-hidden="true" tabindex="-1"></a>        <span class="fu">left_join</span>(<span class="at">x =</span> wc_regions, <span class="at">by =</span> <span class="st">'rgn_id'</span>) <span class="sc">|&gt;</span> </span>
-<span id="cb13-38"><a href="#cb13-38" aria-hidden="true" tabindex="-1"></a>        <span class="fu">mutate</span>(<span class="at">rgn =</span> <span class="fu">str_replace_all</span>(rgn, <span class="st">" "</span>, <span class="st">"</span><span class="sc">\n</span><span class="st">"</span>) <span class="co">#Format EEZ names for mapping labels</span></span>
-<span id="cb13-39"><a href="#cb13-39" aria-hidden="true" tabindex="-1"></a>    )</span>
-<span id="cb13-40"><a href="#cb13-40" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb13-41"><a href="#cb13-41" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Create polygons to map suitable farming locations</span></span>
-<span id="cb13-42"><a href="#cb13-42" aria-hidden="true" tabindex="-1"></a>    suitable_locations <span class="ot">&lt;-</span> <span class="fu">as.polygons</span>(suitable_zones_mask, <span class="at">dissolve =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb13-43"><a href="#cb13-43" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb13-44"><a href="#cb13-44" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Map EEZs by total suitable area</span></span>
-<span id="cb13-45"><a href="#cb13-45" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tmap_options</span>(<span class="at">show.messages =</span> <span class="cn">FALSE</span>,</span>
-<span id="cb13-46"><a href="#cb13-46" aria-hidden="true" tabindex="-1"></a>                 <span class="at">show.warnings =</span> <span class="cn">FALSE</span>)</span>
-<span id="cb13-47"><a href="#cb13-47" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tm_basemap</span>(<span class="st">"Esri.OceanBasemap"</span>) <span class="sc">+</span></span>
-<span id="cb13-48"><a href="#cb13-48" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tm_options</span>(<span class="at">component.autoscale=</span> <span class="cn">FALSE</span>) <span class="sc">+</span></span>
-<span id="cb13-49"><a href="#cb13-49" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tm_shape</span>(eez_suitable_areas) <span class="sc">+</span></span>
-<span id="cb13-50"><a href="#cb13-50" aria-hidden="true" tabindex="-1"></a>        <span class="fu">tm_polygons</span>(<span class="at">fill =</span> <span class="st">'area'</span>,</span>
-<span id="cb13-51"><a href="#cb13-51" aria-hidden="true" tabindex="-1"></a>                    <span class="at">fill.legend =</span> <span class="fu">tm_legend</span>(<span class="at">title =</span> <span class="st">"Total Suitable Area</span><span class="sc">\n</span><span class="st">(square km)"</span>),</span>
-<span id="cb13-52"><a href="#cb13-52" aria-hidden="true" tabindex="-1"></a>                    <span class="at">fill.scale =</span> <span class="fu">tm_scale_continuous</span>(<span class="at">values =</span> <span class="st">'seaborn.icefire'</span>),</span>
-<span id="cb13-53"><a href="#cb13-53" aria-hidden="true" tabindex="-1"></a>                    <span class="at">fill_alpha =</span> <span class="fl">0.5</span>) <span class="sc">+</span></span>
-<span id="cb13-54"><a href="#cb13-54" aria-hidden="true" tabindex="-1"></a>        <span class="fu">tm_text</span>(<span class="at">text =</span> <span class="st">'rgn'</span>,</span>
-<span id="cb13-55"><a href="#cb13-55" aria-hidden="true" tabindex="-1"></a>                <span class="at">size =</span> <span class="fl">0.5</span>,</span>
-<span id="cb13-56"><a href="#cb13-56" aria-hidden="true" tabindex="-1"></a>                <span class="at">col =</span> <span class="st">'black'</span>) <span class="sc">+</span></span>
-<span id="cb13-57"><a href="#cb13-57" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tm_shape</span>(suitable_locations) <span class="sc">+</span></span>
-<span id="cb13-58"><a href="#cb13-58" aria-hidden="true" tabindex="-1"></a>        <span class="fu">tm_polygons</span>(</span>
-<span id="cb13-59"><a href="#cb13-59" aria-hidden="true" tabindex="-1"></a>            <span class="at">fill =</span> <span class="st">'red'</span>) <span class="sc">+</span></span>
-<span id="cb13-60"><a href="#cb13-60" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tm_compass</span>(<span class="at">position =</span> <span class="fu">tm_pos_in</span>(<span class="st">"right"</span>, <span class="st">"top"</span>)) <span class="sc">+</span></span>
-<span id="cb13-61"><a href="#cb13-61" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tm_scalebar</span>(<span class="at">position =</span> <span class="fu">tm_pos_out</span>(<span class="st">"center"</span>, <span class="st">"bottom"</span>)) <span class="sc">+</span></span>
-<span id="cb13-62"><a href="#cb13-62" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tm_legend</span>(<span class="at">postion =</span> <span class="fu">tm_pos_out</span>(<span class="st">'right'</span>, <span class="st">'center'</span>)) <span class="sc">+</span></span>
-<span id="cb13-63"><a href="#cb13-63" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tm_add_legend</span>(<span class="at">fill =</span> <span class="st">'red'</span>,</span>
-<span id="cb13-64"><a href="#cb13-64" aria-hidden="true" tabindex="-1"></a>                  <span class="at">title =</span> <span class="st">"Suitable Locations"</span>,</span>
-<span id="cb13-65"><a href="#cb13-65" aria-hidden="true" tabindex="-1"></a>                  <span class="at">type =</span> <span class="st">'polygons'</span>,</span>
-<span id="cb13-66"><a href="#cb13-66" aria-hidden="true" tabindex="-1"></a>                  <span class="at">position =</span> <span class="fu">tm_pos_out</span>(<span class="st">'right'</span>, <span class="st">'center'</span>)) <span class="sc">+</span></span>
-<span id="cb13-67"><a href="#cb13-67" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tm_title</span>(<span class="fu">paste</span>(<span class="st">"Total area per West Coast EEZ suitable</span><span class="sc">\n</span><span class="st">for"</span>, species, <span class="st">"farming"</span>),</span>
-<span id="cb13-68"><a href="#cb13-68" aria-hidden="true" tabindex="-1"></a>            <span class="at">size =</span> <span class="dv">1</span>,</span>
-<span id="cb13-69"><a href="#cb13-69" aria-hidden="true" tabindex="-1"></a>            <span class="at">position =</span> <span class="fu">tm_pos_out</span>(<span class="st">"center"</span>, <span class="st">"top"</span>))</span>
-<span id="cb13-70"><a href="#cb13-70" aria-hidden="true" tabindex="-1"></a>    }</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Create a function to map suitable locations for farming given a species, </span></span>
+<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>suitable_farming_locations <span class="ot">&lt;-</span> <span class="cf">function</span>(species, temp_min, temp_max, depth_min, depth_max) {</span>
+<span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (depth_max <span class="sc">&gt;</span> <span class="dv">0</span>) {</span>
+<span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a>        <span class="fu">warning</span> (<span class="st">"Depths expected as negative values or 0"</span>)}</span>
+<span id="cb22-5"><a href="#cb22-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb22-6"><a href="#cb22-6" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Categorize suitable temperatures</span></span>
+<span id="cb22-7"><a href="#cb22-7" aria-hidden="true" tabindex="-1"></a>    sst_rcl <span class="ot">&lt;-</span> <span class="fu">matrix</span>(<span class="fu">c</span>(</span>
+<span id="cb22-8"><a href="#cb22-8" aria-hidden="true" tabindex="-1"></a>       <span class="sc">-</span><span class="cn">Inf</span>, temp_min, <span class="dv">0</span>,</span>
+<span id="cb22-9"><a href="#cb22-9" aria-hidden="true" tabindex="-1"></a>        temp_min, temp_max, <span class="dv">1</span>,</span>
+<span id="cb22-10"><a href="#cb22-10" aria-hidden="true" tabindex="-1"></a>        temp_max, <span class="cn">Inf</span>, <span class="dv">0</span></span>
+<span id="cb22-11"><a href="#cb22-11" aria-hidden="true" tabindex="-1"></a>    ), <span class="at">ncol =</span> <span class="dv">3</span>, <span class="at">byrow =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb22-12"><a href="#cb22-12" aria-hidden="true" tabindex="-1"></a>    sst_zones <span class="ot">&lt;-</span> <span class="fu">classify</span>(sst_mean_c, <span class="at">rcl =</span> sst_rcl)</span>
+<span id="cb22-13"><a href="#cb22-13" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Categorize suitable depths</span></span>
+<span id="cb22-14"><a href="#cb22-14" aria-hidden="true" tabindex="-1"></a>    depth_rcl <span class="ot">&lt;-</span> <span class="fu">matrix</span>(<span class="fu">c</span>(</span>
+<span id="cb22-15"><a href="#cb22-15" aria-hidden="true" tabindex="-1"></a>        <span class="sc">-</span><span class="cn">Inf</span>, depth_max, <span class="dv">0</span>,</span>
+<span id="cb22-16"><a href="#cb22-16" aria-hidden="true" tabindex="-1"></a>        depth_max, depth_min, <span class="dv">1</span>,</span>
+<span id="cb22-17"><a href="#cb22-17" aria-hidden="true" tabindex="-1"></a>        depth_min, <span class="cn">Inf</span>, <span class="dv">0</span></span>
+<span id="cb22-18"><a href="#cb22-18" aria-hidden="true" tabindex="-1"></a>    ), <span class="at">ncol =</span><span class="dv">3</span>, <span class="at">byrow =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb22-19"><a href="#cb22-19" aria-hidden="true" tabindex="-1"></a>    depth_zones <span class="ot">&lt;-</span> <span class="fu">classify</span>(depth_cropped, <span class="at">rcl =</span> depth_rcl)</span>
+<span id="cb22-20"><a href="#cb22-20" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb22-21"><a href="#cb22-21" aria-hidden="true" tabindex="-1"></a>    <span class="co">#Create a mask to identify suitable farming areas</span></span>
+<span id="cb22-22"><a href="#cb22-22" aria-hidden="true" tabindex="-1"></a>    suitable <span class="ot">&lt;-</span> <span class="fu">c</span>(sst_zones, depth_zones) <span class="sc">|&gt;</span> <span class="fu">lapp</span>(<span class="at">fun =</span> <span class="cf">function</span>(sst, depth) sst<span class="sc">*</span>depth)</span>
+<span id="cb22-23"><a href="#cb22-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb22-24"><a href="#cb22-24" aria-hidden="true" tabindex="-1"></a>    suitable_zones_mask <span class="ot">&lt;-</span> <span class="fu">cellSize</span>(suitable, <span class="at">unit =</span> <span class="st">'km'</span>, <span class="at">mask =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span> </span>
+<span id="cb22-25"><a href="#cb22-25" aria-hidden="true" tabindex="-1"></a>        <span class="fu">mask</span>(suitable, <span class="at">maskvalues =</span> <span class="dv">0</span>)</span>
+<span id="cb22-26"><a href="#cb22-26" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb22-27"><a href="#cb22-27" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Make the crs of EEZ locations match crs of suitable locations</span></span>
+<span id="cb22-28"><a href="#cb22-28" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> (<span class="fu">crs</span>(wc_regions) <span class="sc">!=</span> <span class="fu">crs</span>(suitable)){</span>
+<span id="cb22-29"><a href="#cb22-29" aria-hidden="true" tabindex="-1"></a>         sf<span class="sc">::</span><span class="fu">st_crs</span>(wc_regions) <span class="ot">&lt;-</span> terra<span class="sc">::</span><span class="fu">crs</span>(suitable)</span>
+<span id="cb22-30"><a href="#cb22-30" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb22-31"><a href="#cb22-31" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb22-32"><a href="#cb22-32" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Convert EEZ location data into a raster</span></span>
+<span id="cb22-33"><a href="#cb22-33" aria-hidden="true" tabindex="-1"></a>    eez_suitable <span class="ot">&lt;-</span> <span class="fu">rasterize</span>(wc_regions, suitable, <span class="at">field =</span> <span class="st">'rgn_id'</span>)</span>
+<span id="cb22-34"><a href="#cb22-34" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb22-35"><a href="#cb22-35" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Calculate total area covered by suitable locations</span></span>
+<span id="cb22-36"><a href="#cb22-36" aria-hidden="true" tabindex="-1"></a>    eez_suitable_areas <span class="ot">&lt;-</span> <span class="fu">zonal</span>(suitable_zones_mask, eez_suitable, <span class="at">fun =</span> <span class="st">"sum"</span>, <span class="at">na.rm =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span> </span>
+<span id="cb22-37"><a href="#cb22-37" aria-hidden="true" tabindex="-1"></a>        <span class="fu">left_join</span>(<span class="at">x =</span> wc_regions, <span class="at">by =</span> <span class="st">'rgn_id'</span>) <span class="sc">|&gt;</span> </span>
+<span id="cb22-38"><a href="#cb22-38" aria-hidden="true" tabindex="-1"></a>        <span class="fu">mutate</span>(<span class="at">rgn =</span> <span class="fu">str_replace_all</span>(rgn, <span class="st">" "</span>, <span class="st">"</span><span class="sc">\n</span><span class="st">"</span>) <span class="co">#Format EEZ names for mapping labels</span></span>
+<span id="cb22-39"><a href="#cb22-39" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb22-40"><a href="#cb22-40" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb22-41"><a href="#cb22-41" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Create polygons to map suitable farming locations</span></span>
+<span id="cb22-42"><a href="#cb22-42" aria-hidden="true" tabindex="-1"></a>    suitable_locations <span class="ot">&lt;-</span> <span class="fu">as.polygons</span>(suitable_zones_mask, <span class="at">dissolve =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb22-43"><a href="#cb22-43" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb22-44"><a href="#cb22-44" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Map EEZs by total suitable area</span></span>
+<span id="cb22-45"><a href="#cb22-45" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tmap_options</span>(<span class="at">show.messages =</span> <span class="cn">FALSE</span>,</span>
+<span id="cb22-46"><a href="#cb22-46" aria-hidden="true" tabindex="-1"></a>                 <span class="at">show.warnings =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb22-47"><a href="#cb22-47" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tm_basemap</span>(<span class="st">"Esri.OceanBasemap"</span>) <span class="sc">+</span></span>
+<span id="cb22-48"><a href="#cb22-48" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tm_options</span>(<span class="at">component.autoscale=</span> <span class="cn">FALSE</span>) <span class="sc">+</span></span>
+<span id="cb22-49"><a href="#cb22-49" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tm_shape</span>(eez_suitable_areas) <span class="sc">+</span></span>
+<span id="cb22-50"><a href="#cb22-50" aria-hidden="true" tabindex="-1"></a>        <span class="fu">tm_polygons</span>(<span class="at">fill =</span> <span class="st">'area'</span>,</span>
+<span id="cb22-51"><a href="#cb22-51" aria-hidden="true" tabindex="-1"></a>                    <span class="at">fill.legend =</span> <span class="fu">tm_legend</span>(<span class="at">title =</span> <span class="st">"Total Suitable Area</span><span class="sc">\n</span><span class="st">(square km)"</span>),</span>
+<span id="cb22-52"><a href="#cb22-52" aria-hidden="true" tabindex="-1"></a>                    <span class="at">fill.scale =</span> <span class="fu">tm_scale_continuous</span>(<span class="at">values =</span> <span class="st">'seaborn.icefire'</span>),</span>
+<span id="cb22-53"><a href="#cb22-53" aria-hidden="true" tabindex="-1"></a>                    <span class="at">fill_alpha =</span> <span class="fl">0.5</span>) <span class="sc">+</span></span>
+<span id="cb22-54"><a href="#cb22-54" aria-hidden="true" tabindex="-1"></a>        <span class="fu">tm_text</span>(<span class="at">text =</span> <span class="st">'rgn'</span>,</span>
+<span id="cb22-55"><a href="#cb22-55" aria-hidden="true" tabindex="-1"></a>                <span class="at">size =</span> <span class="fl">0.5</span>,</span>
+<span id="cb22-56"><a href="#cb22-56" aria-hidden="true" tabindex="-1"></a>                <span class="at">col =</span> <span class="st">'black'</span>) <span class="sc">+</span></span>
+<span id="cb22-57"><a href="#cb22-57" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tm_shape</span>(suitable_locations) <span class="sc">+</span></span>
+<span id="cb22-58"><a href="#cb22-58" aria-hidden="true" tabindex="-1"></a>        <span class="fu">tm_polygons</span>(</span>
+<span id="cb22-59"><a href="#cb22-59" aria-hidden="true" tabindex="-1"></a>            <span class="at">fill =</span> <span class="st">'red'</span>) <span class="sc">+</span></span>
+<span id="cb22-60"><a href="#cb22-60" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tm_compass</span>(<span class="at">position =</span> <span class="fu">tm_pos_in</span>(<span class="st">"right"</span>, <span class="st">"top"</span>)) <span class="sc">+</span></span>
+<span id="cb22-61"><a href="#cb22-61" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tm_scalebar</span>(<span class="at">position =</span> <span class="fu">tm_pos_out</span>(<span class="st">"center"</span>, <span class="st">"bottom"</span>)) <span class="sc">+</span></span>
+<span id="cb22-62"><a href="#cb22-62" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tm_legend</span>(<span class="at">postion =</span> <span class="fu">tm_pos_out</span>(<span class="st">'right'</span>, <span class="st">'center'</span>)) <span class="sc">+</span></span>
+<span id="cb22-63"><a href="#cb22-63" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tm_add_legend</span>(<span class="at">fill =</span> <span class="st">'red'</span>,</span>
+<span id="cb22-64"><a href="#cb22-64" aria-hidden="true" tabindex="-1"></a>                  <span class="at">title =</span> <span class="st">"Suitable Locations"</span>,</span>
+<span id="cb22-65"><a href="#cb22-65" aria-hidden="true" tabindex="-1"></a>                  <span class="at">type =</span> <span class="st">'polygons'</span>,</span>
+<span id="cb22-66"><a href="#cb22-66" aria-hidden="true" tabindex="-1"></a>                  <span class="at">position =</span> <span class="fu">tm_pos_out</span>(<span class="st">'right'</span>, <span class="st">'center'</span>)) <span class="sc">+</span></span>
+<span id="cb22-67"><a href="#cb22-67" aria-hidden="true" tabindex="-1"></a>    <span class="fu">tm_title</span>(<span class="fu">paste</span>(<span class="st">"Total area per West Coast EEZ suitable</span><span class="sc">\n</span><span class="st">for"</span>, species, <span class="st">"farming"</span>),</span>
+<span id="cb22-68"><a href="#cb22-68" aria-hidden="true" tabindex="-1"></a>            <span class="at">size =</span> <span class="dv">1</span>,</span>
+<span id="cb22-69"><a href="#cb22-69" aria-hidden="true" tabindex="-1"></a>            <span class="at">position =</span> <span class="fu">tm_pos_out</span>(<span class="st">"center"</span>, <span class="st">"top"</span>))</span>
+<span id="cb22-70"><a href="#cb22-70" aria-hidden="true" tabindex="-1"></a>    }</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <section id="olympia-oysters" class="level3">
 <h3 class="anchored" data-anchor-id="olympia-oysters">Olympia Oysters</h3>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Identify suitable farming locations for oysters</span></span>
-<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a><span class="fu">suitable_farming_locations</span>(<span class="st">'oyster'</span>, <span class="at">temp_min =</span> <span class="dv">11</span>, <span class="at">temp_max =</span> <span class="dv">30</span>, <span class="at">depth_min =</span> <span class="dv">0</span>, <span class="at">depth_max =</span> <span class="sc">-</span><span class="dv">70</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Identify suitable farming locations for oysters</span></span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a><span class="fu">suitable_farming_locations</span>(<span class="st">'oyster'</span>, <span class="at">temp_min =</span> <span class="dv">11</span>, <span class="at">temp_max =</span> <span class="dv">30</span>, <span class="at">depth_min =</span> <span class="dv">0</span>, <span class="at">depth_max =</span> <span class="sc">-</span><span class="dv">70</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
@@ -430,18 +440,18 @@ Geodetic CRS:  WGS 84</code></pre>
 </div>
 </div>
 </div>
-<p>Olympia oysters have an optimal temperature range of 11 to 30 degrees Celsius, and an optimal depth range of up to 70 meters <a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a>. Considering both of these factors, Central California has the greatest total area suitable for oyster farming, followed by Southern California and Washington. Northern California is the least suited. The majority of the suitable area in Central California lies in the San Francsisco and Monterey Bay areas, though appropriate locations can be found throughout much of the coastline.</p>
+<p>Olympia oysters have an optimal temperature range of 11 to 30 degrees Celsius, and an optimal depth range of up to 70 meters <a href="#fn6" class="footnote-ref" id="fnref6" role="doc-noteref"><sup>6</sup></a>. Considering both of these factors, this model indicates that the Central California has the greatest total area suitable for oyster farming, followed by Southern California and Washington. Northern California is the least suited. The majority of the suitable area in Central California lies in the San Francsisco and Monterey Bay areas, though appropriate locations can be found throughout much of the coastline.</p>
 </section>
 <section id="giant-kelp-and-bull-kelp" class="level3">
 <h3 class="anchored" data-anchor-id="giant-kelp-and-bull-kelp">Giant Kelp and Bull Kelp</h3>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Identify suitable farming locations for giant bladder kelp</span></span>
-<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>giant_kelp <span class="ot">&lt;-</span> <span class="fu">suitable_farming_locations</span>(<span class="st">'giant bladder kelp'</span>, <span class="at">temp_min =</span> <span class="dv">3</span>, <span class="at">temp_max =</span> <span class="dv">18</span>, <span class="at">depth_min =</span> <span class="dv">2</span>, <span class="at">depth_max =</span> <span class="sc">-</span><span class="dv">30</span>)</span>
-<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Identify suitable farming locations for giant bladder kelp</span></span>
-<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>bull_kelp <span class="ot">&lt;-</span> <span class="fu">suitable_farming_locations</span>(<span class="st">'bull kelp'</span>, <span class="at">temp_min =</span> <span class="dv">3</span>, <span class="at">temp_max =</span> <span class="dv">17</span>, <span class="at">depth_min =</span> <span class="dv">0</span>, <span class="at">depth_max =</span> <span class="sc">-</span><span class="dv">40</span>)</span>
-<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a><span class="fu">tmap_arrange</span>(giant_kelp, bull_kelp)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb24"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Identify suitable farming locations for giant bladder kelp</span></span>
+<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a>giant_kelp <span class="ot">&lt;-</span> <span class="fu">suitable_farming_locations</span>(<span class="st">'giant bladder kelp'</span>, <span class="at">temp_min =</span> <span class="dv">3</span>, <span class="at">temp_max =</span> <span class="dv">18</span>, <span class="at">depth_min =</span> <span class="dv">2</span>, <span class="at">depth_max =</span> <span class="sc">-</span><span class="dv">30</span>)</span>
+<span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb24-4"><a href="#cb24-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Identify suitable farming locations for giant bladder kelp</span></span>
+<span id="cb24-5"><a href="#cb24-5" aria-hidden="true" tabindex="-1"></a>bull_kelp <span class="ot">&lt;-</span> <span class="fu">suitable_farming_locations</span>(<span class="st">'bull kelp'</span>, <span class="at">temp_min =</span> <span class="dv">3</span>, <span class="at">temp_max =</span> <span class="dv">17</span>, <span class="at">depth_min =</span> <span class="dv">0</span>, <span class="at">depth_max =</span> <span class="sc">-</span><span class="dv">40</span>)</span>
+<span id="cb24-6"><a href="#cb24-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb24-7"><a href="#cb24-7" aria-hidden="true" tabindex="-1"></a><span class="fu">tmap_arrange</span>(giant_kelp, bull_kelp)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
@@ -450,18 +460,18 @@ Geodetic CRS:  WGS 84</code></pre>
 </div>
 </div>
 </div>
-<p>Both kelps thrive in low temperature, but at slightly varying depths. Giant kelp have an optimal temperature range of 3 to 17 degrees Celsius, and an optimal depth range of up to 40 meters<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a>. Bull kelp have an optimal temperature range of 3 to 18 degrees Celsius, and an optimal depth range of up to 30 meters<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a>. Considering both of these factors, Washington is the best suited for the faming of both, followed by Cental California. Northern California is the least suitable. The majority of Washington’s coastline is suitable for farming both species though the range of appropriate habitat is larger for bull kelp due to its greater depth tolerance. In Central California, suitable locations for both species are restricted primarily to the San Francisco Bay, though a portion of the Monterey bay is also suitable for bull kelp. Additionally, a greater area of Southern California is suitable for bull kelp than giant kelp, including down to the San Diego area. Washington may find giant kelp more suitable for aquaculture, but zones further south may find greater opportunity for bull kelp cultivation.</p>
+<p>Both kelps thrive in low temperature, but at slightly varying depths. Giant kelp have an optimal temperature range of 3 to 17 degrees Celsius, and an optimal depth range of up to 40 meters<a href="#fn7" class="footnote-ref" id="fnref7" role="doc-noteref"><sup>7</sup></a>. Bull kelp have an optimal temperature range of 3 to 18 degrees Celsius, and an optimal depth range of up to 30 meters<a href="#fn8" class="footnote-ref" id="fnref8" role="doc-noteref"><sup>8</sup></a>. The model suggests that Washington is the best suited for the faming of both, followed by Cental California. Northern California is the least suitable. The majority of Washington’s coastline is suitable for farming both species, though the range of appropriate habitat is larger for bull kelp due to its greater depth tolerance. In Central California, suitable locations for both species are restricted primarily to the San Francisco Bay, though a portion of the Monterey bay is also suitable for bull kelp. Additionally, a greater area of Southern California is suitable for bull kelp than giant kelp, including down to the San Diego area. Washington may find giant kelp more suitable for aquaculture, but zones further south may find greater opportunity for bull kelp cultivation.</p>
 </section>
 </section>
 <section id="limitations-and-further-analysis" class="level2">
 <h2 class="anchored" data-anchor-id="limitations-and-further-analysis">Limitations and Further Analysis</h2>
-<p>The use of this tool is not exclusive to commerically-significant species. It can also be used to assess the habitat ranges of at-risk species such as eelgrass and surfgrass, highlighting potential locations for conservation restoration. It can also compare ranges of pests and protective predators to suitable habitat locations, emphasizing areas where protective predators can be encouraged or where pests may pose a greater threat. For example, this tool and further inform oyster aquaculture by highlighting areas where invasive whelks are likely to thrive, or find suitable habitat that overlaps with habitat for protective cancerid crabs<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a>.</p>
-<p>However, this analysis oversimplifies the habitat needs of species by only considering depth and temperature. Other factors such as salinity and wave exposure can also influence species survival and growth. This method can be easily expanded to incorporate data on other variables such salinity and wave exposure, handling them similarly to depth and sea surface temperature. This current interation also assumes that all area is available for use, ignoring locations of marine protected areas and existing industries. Further work on this method can compare potential locations to current use and protected status, excluding areas covered by existing aquaculture or protected areas that prohibit aquaculture to further refine suitable locations. While currently an oversimilification, this interation serves as a proof-of-concept for a more complex model.</p>
-<p>It is important to note tha this method lacks any indication of high-regenerative need areas. To optimize ecological benefits, this method must be paired with one that identifies degraded ecosystems. This can be done by comparing historical species ranges to current ranges, then using this method to find suitable areas within those historic ranges. An additional method that assesses need for economic development can also be paired with these methods to optimize social benefits of regenerative aquaculture.</p>
+<p>This model does not exclusively apply commerically-significant species. It can also assess the habitat ranges of at-risk species such as eelgrass and surfgrass, highlighting potential locations for conservation restoration. Additionally, it can map ranges of pests and protective predators to suitable habitat locations, emphasizing areas where protective predators can be encouraged or where pests may pose a greater threat. For example, this model can further inform Olympia oyster aquaculture by highlighting areas where invasive whelks are likely to thrive, or finding suitable habitat that may overlap with habitat for protective cancerid crabs<a href="#fn9" class="footnote-ref" id="fnref9" role="doc-noteref"><sup>9</sup></a>.</p>
+<p>However, this analysis oversimplifies the habitat needs of species by only considering depth and temperature. Other factors such as salinity and wave exposure also influence species survival and growth. This model can easily expand to incorporate data on other variables such salinity and wave exposure, handling them similarly to depth and sea surface temperature using open-source data. This current iteration also assumes that all area is available for use, ignoring locations of marine protected areas and existing industries. Further work on this model can compare potential locations to current use and protected status, excluding areas covered by existing aquaculture or protected areas that prohibit aquaculture to further refine suitable locations. While currently an oversimplification, this iteration serves as a proof-of-concept for a more complex model.</p>
+<p>It is important to note that this method lacks any indication of high regenerative need areas. To optimize ecological benefits, this model must be paired with one that identifies degraded ecosystems. Such a method may compare historical species ranges to current ranges, then using this method to find suitable areas within those historic ranges that retain suitable environmental conditions. An additional method that assesses need for economic development can also be paired with this model to optimize social benefits of regenerative aquaculture. Overall, this model illustrates how combining open-source data and analysis tools can create a reproducible model to identify suitable habitats that can be adapted to any input species’ needed environmental conditions, facilitating regenerative aqualculture planning.</p>
 </section>
 <section id="references" class="level2">
 <h2 class="anchored" data-anchor-id="references">References</h2>
-<p><strong>Thumbnail image courtesy of <a href="https://www.pacificseafarms.com/">Pacific Sea Farms</a></strong></p>
+<p><em>Thumbnail image courtesy of <a href="https://www.pacificseafarms.com/">Pacific Sea Farms</a></em></p>
 
 
 </section>
@@ -485,12 +495,12 @@ Geodetic CRS:  WGS 84</code></pre>
   title = {Identifying {Priority} {Regenerative} {Aquaculture}
     {Locations}},
   date = {2026-12-02},
-  url = {https://gingersknapp.github.io/posts/eds223-final},
+  url = {https://gingersknapp.github.io/posts/regenerative-aquaculture},
   langid = {en}
 }
 </code></pre><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-knapp2026" class="csl-entry quarto-appendix-citeas" role="listitem">
 Knapp, Olivia. 2026. <span>“Identifying Priority Regenerative
-Aquaculture Locations.”</span> December 2. <a href="https://gingersknapp.github.io/posts/eds223-final">https://gingersknapp.github.io/posts/eds223-final</a>.
+Aquaculture Locations.”</span> December 2. <a href="https://gingersknapp.github.io/posts/regenerative-aquaculture">https://gingersknapp.github.io/posts/regenerative-aquaculture</a>.
 </div></div></section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {

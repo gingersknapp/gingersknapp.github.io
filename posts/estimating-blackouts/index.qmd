@@ -1,0 +1,37 @@
+---
+title: "Houston Blackouts:  Estimating power outage range from changes in night lights"
+description: "Final project for EDS 223"
+date: 12-02-2026
+categories: [R, MEDS, Geospatial, Restorative Agriculture]
+bibliography: references.bib
+citation:
+    url: https://gingersknapp.github.io/posts/eds223-final
+#image: ../media/headshot.avif
+draft: true
+---
+## Challenges in Determining the size of Power outages
+
+## Solution: Estimating outages based in changes in night lights
+
+### Trade-Offs
+
+## Further Analysis
+
+
+
+### Method 1 to add footnote
+
+I am going to insert a footnote here[^1]
+
+
+### Method 2 - Inline
+ I am going to insert an inline foot note here ^[Here is my inline footnote].
+
+[^1]: Here is the asssociated footnote text,
+
+```{r}
+# Read in data 
+# Or visualize data
+```
+
+This was explored in previous work[@csik2021].
