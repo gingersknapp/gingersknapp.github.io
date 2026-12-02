@@ -6,7 +6,6 @@ categories: [R, MEDS, Geospatial, Agriculture, Restoration]
 citation:
     url: https://gingersknapp.github.io/posts/regenerative-aquaculture
 image: https://images.squarespace-cdn.com/content/v1/532df6e5e4b0bd8ef034de09/4ab09a54-8913-4219-a144-1f8c4a36a4fa/PSF+images-3.jpg
-github: https://github.com/gingersknapp/regenerative-aquaculture-locations
 draft: false
 ---
 
@@ -24,7 +23,7 @@ While spatial analysis has shown general suitability on a global scale, finer sc
 
 Oyster and brown kelp farming provide excellent opportunities for restorative aquaculture in the Eastern North Pacific. Both provide habitat for an enormous diversity of fish and invertabrates, food and safety for iconic, at-risk animals like sea otters and shorebirds, and coastal protection from strong waves and tides.  From an economic perspective, both are some of the most resource-efficicent food sources, requiring near-zero input of feed, freshwater, or land and creating very little carbon emissions [^1]. Oysters are directly-consumable and their shells can be used for soil amendment and construction material.  Kelp like bull kelp and giant bladder kelp is used in a variety of products from dietary supplements to salad dressings to lotions to paint, and as organic fertilizer.  Both have diverse economic value and foundational ecological value.
 
-This analysis examines which Exclusive Economic Zones (EEZ) on the United States' West Coast are best suited for marine aquaculture of Olympia oysters (*Ostrea lurida*, the only oyster species native to the West Coast of North America) and two species of large brown kelp: giant kelp (*Macrocystis pyrifera*) and bull kelp (*Nereocystis luetkeana*).  Location suitability is determined based on the species' optimal range of sea surface temperature (SST) and depth.
+This analysis examines which Exclusive Economic Zones (EEZ) on the United States' West Coast are best suited for marine aquaculture of Olympia oysters (*Ostrea lurida*, the only oyster species native to the West Coast of North America) and two species of large brown kelp: giant kelp (*Macrocystis pyrifera*) and bull kelp (*Nereocystis luetkeana*).  Location suitability is determined based on the species' optimal range of sea surface temperature (SST) and depth. More information can be found at the [GitHub repository](https://github.com/gingersknapp/regenerative-aquaculture-locations) for this project.
 
 ## The Data
 

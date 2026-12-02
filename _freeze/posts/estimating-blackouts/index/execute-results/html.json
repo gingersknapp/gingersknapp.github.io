@@ -1,0 +1,15 @@
+{
+  "hash": "2baef07ad78fc992184b7f8b549ba2a7",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Houston Blackouts:  Estimating power outage range from changes in night lights\"\ndescription: \"Final project for EDS 223\"\ndate: 12-02-2026\ncategories: [R, MEDS, Geospatial, Restorative Agriculture]\nbibliography: references.bib\ncitation:\n    url: https://gingersknapp.github.io/posts/eds223-final\n#image: ../media/headshot.avif\ndraft: true\n---\n## Challenges in Determining the size of Power outages\n\n## Solution: Estimating outages based in changes in night lights\n\n### Trade-Offs\n\n## Further Analysis\n\n\n\n### Method 1 to add footnote\n\nI am going to insert a footnote here[^1]\n\n\n### Method 2 - Inline\n I am going to insert an inline foot note here ^[Here is my inline footnote].\n\n[^1]: Here is the asssociated footnote text,\n\n\n::: {.cell}\n\n```{.r .cell-code}\n# Read in data \n# Or visualize data\n```\n:::\n\n\nThis was explored in previous work[@csik2021].",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
