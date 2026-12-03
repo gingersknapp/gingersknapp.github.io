@@ -248,7 +248,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#clip-raster-to-geometry" id="toc-clip-raster-to-geometry" class="nav-link" data-scroll-target="#clip-raster-to-geometry">Clip raster to geometry</a></li>
   <li><a href="#choose-a-projected-crs" id="toc-choose-a-projected-crs" class="nav-link" data-scroll-target="#choose-a-projected-crs">Choose a projected CRS</a></li>
   <li><a href="#calculate-land-cover-statistics" id="toc-calculate-land-cover-statistics" class="nav-link" data-scroll-target="#calculate-land-cover-statistics">Calculate Land Cover Statistics</a></li>
-  <li><a href="#palisades-land-statistics" id="toc-palisades-land-statistics" class="nav-link" data-scroll-target="#palisades-land-statistics">Palisades Land Statistics</a>
+  <li><a href="#palisades-land-cover-statistics" id="toc-palisades-land-cover-statistics" class="nav-link" data-scroll-target="#palisades-land-cover-statistics">Palisades Land Cover Statistics</a>
   <ul class="collapse">
   <li><a href="#acknowledgements" id="toc-acknowledgements" class="nav-link" data-scroll-target="#acknowledgements">Acknowledgements</a></li>
   <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
@@ -2049,7 +2049,7 @@ Resolution:  (10.0, -10.0)</code></pre>
 </div>
 </div>
 <p>We can now use this information to compare the land cover classes with the most area.</p>
-<div id="059c7883" class="cell" data-execution_count="36">
+<div id="059c7883" class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb41"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Create plots of the relative proportions and total areea of the land cover</span></span>
 <span id="cb41-2"><a href="#cb41-2" aria-hidden="true" tabindex="-1"></a><span class="co"># classes covering 99% of the area </span></span>
 <span id="cb41-3"><a href="#cb41-3" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(<span class="dv">1</span>, <span class="dv">2</span>, figsize<span class="op">=</span>(<span class="dv">12</span>, <span class="fl">4.5</span>))</span>
@@ -2080,7 +2080,7 @@ Resolution:  (10.0, -10.0)</code></pre>
 <span id="cb41-28"><a href="#cb41-28" aria-hidden="true" tabindex="-1"></a>ax[<span class="dv">1</span>].spines[<span class="st">'top'</span>].set_visible(<span class="va">False</span>)</span>
 <span id="cb41-29"><a href="#cb41-29" aria-hidden="true" tabindex="-1"></a>ax[<span class="dv">1</span>].spines[<span class="st">'right'</span>].set_visible(<span class="va">False</span>)</span>
 <span id="cb41-30"><a href="#cb41-30" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb41-31"><a href="#cb41-31" aria-hidden="true" tabindex="-1"></a>fig.suptitle(<span class="st">"Land cover types in the Eaton Fire perimeter (2025)"</span>, fontsize<span class="op">=</span><span class="dv">14</span>)</span>
+<span id="cb41-31"><a href="#cb41-31" aria-hidden="true" tabindex="-1"></a>fig.suptitle(<span class="st">"Land cover classes in the Eaton Fire perimeter (2025)"</span>, fontsize<span class="op">=</span><span class="dv">14</span>)</span>
 <span id="cb41-32"><a href="#cb41-32" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div>
@@ -2091,11 +2091,11 @@ Resolution:  (10.0, -10.0)</code></pre>
 </div>
 </div>
 </section>
-<section id="palisades-land-statistics" class="level2">
-<h2 class="anchored" data-anchor-id="palisades-land-statistics">Palisades Land Statistics</h2>
+<section id="palisades-land-cover-statistics" class="level2">
+<h2 class="anchored" data-anchor-id="palisades-land-cover-statistics">Palisades Land Cover Statistics</h2>
 <p>Now we can repeat this process to generate the same statistics for the Palisades Fire, starting by cropping the land cover raster to the Palisades fire perimeter to generate a map of the land cover classes.</p>
-<div id="2b6bc5bc" class="cell" data-execution_count="44">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb42"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a><span class="co"># code-fold</span></span>
+<div id="2b6bc5bc" class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb42"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a><span class="co"># code-fold:true</span></span>
 <span id="cb42-2"><a href="#cb42-2" aria-hidden="true" tabindex="-1"></a><span class="co"># Create list of bounding box coords for search in 4326 CRS</span></span>
 <span id="cb42-3"><a href="#cb42-3" aria-hidden="true" tabindex="-1"></a>palisades_bbox <span class="op">=</span> <span class="bu">list</span>(palisades.to_crs(<span class="st">'epsg: 4326'</span>).total_bounds)</span>
 <span id="cb42-4"><a href="#cb42-4" aria-hidden="true" tabindex="-1"></a></span>
@@ -2130,7 +2130,7 @@ Resolution:  (10.0, -10.0)</code></pre>
 <span id="cb42-33"><a href="#cb42-33" aria-hidden="true" tabindex="-1"></a>               colors<span class="op">=</span><span class="bu">list</span>(labels[<span class="st">'color'</span>]),</span>
 <span id="cb42-34"><a href="#cb42-34" aria-hidden="true" tabindex="-1"></a>               add_colorbar<span class="op">=</span><span class="va">False</span>)</span>
 <span id="cb42-35"><a href="#cb42-35" aria-hidden="true" tabindex="-1"></a>ax.legend(handles<span class="op">=</span>legend_entries, loc<span class="op">=</span><span class="st">'upper left'</span>, bbox_to_anchor<span class="op">=</span>(<span class="dv">1</span>, <span class="dv">1</span>))</span>
-<span id="cb42-36"><a href="#cb42-36" aria-hidden="true" tabindex="-1"></a>ax.set_title(<span class="st">'Land cover classes within the Eaton Fire perimeter (2023)'</span>)</span>
+<span id="cb42-36"><a href="#cb42-36" aria-hidden="true" tabindex="-1"></a>ax.set_title(<span class="st">'Land cover classes within the Palisades Fire perimeter (2023)'</span>)</span>
 <span id="cb42-37"><a href="#cb42-37" aria-hidden="true" tabindex="-1"></a>ax.axis(<span class="st">'off'</span>)</span>
 <span id="cb42-38"><a href="#cb42-38" aria-hidden="true" tabindex="-1"></a>plt.show()                   </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
@@ -2142,7 +2142,7 @@ Resolution:  (10.0, -10.0)</code></pre>
 </div>
 </div>
 <div id="f1f144f6" class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb43"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a><span class="co"># code-fold</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb43"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a><span class="co"># code-fold:true</span></span>
 <span id="cb43-2"><a href="#cb43-2" aria-hidden="true" tabindex="-1"></a><span class="co"># Create a table of codes and their relative counts</span></span>
 <span id="cb43-3"><a href="#cb43-3" aria-hidden="true" tabindex="-1"></a>palpix_counts <span class="op">=</span> pd.DataFrame({</span>
 <span id="cb43-4"><a href="#cb43-4" aria-hidden="true" tabindex="-1"></a>    <span class="st">'code'</span> : np.unique(lulc_palclip, return_counts<span class="op">=</span><span class="va">True</span>)[<span class="dv">0</span>],</span>
@@ -2180,7 +2180,7 @@ Resolution:  (10.0, -10.0)</code></pre>
 <span id="cb43-36"><a href="#cb43-36" aria-hidden="true" tabindex="-1"></a>ax[<span class="dv">1</span>].spines[<span class="st">'top'</span>].set_visible(<span class="va">False</span>)</span>
 <span id="cb43-37"><a href="#cb43-37" aria-hidden="true" tabindex="-1"></a>ax[<span class="dv">1</span>].spines[<span class="st">'right'</span>].set_visible(<span class="va">False</span>)</span>
 <span id="cb43-38"><a href="#cb43-38" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb43-39"><a href="#cb43-39" aria-hidden="true" tabindex="-1"></a>fig.suptitle(<span class="st">"Land cover types in the Palisades Fire perimeter (2025)"</span>, fontsize<span class="op">=</span><span class="dv">14</span>)</span>
+<span id="cb43-39"><a href="#cb43-39" aria-hidden="true" tabindex="-1"></a>fig.suptitle(<span class="st">"Land cover classes in the Palisades Fire perimeter (2025)"</span>, fontsize<span class="op">=</span><span class="dv">14</span>)</span>
 <span id="cb43-40"><a href="#cb43-40" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display">
 <div>
