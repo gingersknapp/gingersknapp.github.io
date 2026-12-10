@@ -84,14 +84,14 @@ if(mean(res(depth_cropped) == res(sst_mean_c)) == 1) {
 
 Our data is raster maps of the average SST and depths in 5km by 5km grid cells across our focal area (the EEZs off of the West Coast of the contiguous US).  Translating this into calculated suitable areas in each region's EEZ and mapped locations takes a few steps.
 
- ```{r, echo=FALSE, message=FALSE, results=FALSE}
+```{r, echo=FALSE, message=FALSE, results=FALSE}
 # Set example parameters
 species = 'Olympia oyster'
 temp_min = 11
 temp_max = 30
 depth_min = 0
 depth_max = -70
- ```
+```
 
 ### Step 1: Classify surface temperature and depths based on a species' prefered ranges
 
