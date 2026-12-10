@@ -25,7 +25,7 @@ This example model seeks to identify the total area in each Exclusive Economic Z
 
 ## The Data
 
- Sea surface temperatures used in this analysis are obtained as raster files from the National Oceanic and Atmospheric Agency's (NOAA) 5km Daily Global Satellite Sea Surface Temperature Anomaly v3.1.  Measurements are taken as daily averages over a 5km resolution which are then averaged over a year. This analysis then averages measurements over four years between 2008 and 2012[^3].  Bathymetry (depth) measurements are taken from the General Bathymetric Chart of the Oceans (GEBCO)[^4]. This analysis matches the resolution of depth measurements to the 5 km resolution of sea surface temperatures using bilinear resampling. Both data source files cover the West Coast of the contiguous United States and corresponding state Exclusive Economic Zones, sharing the same extents and coordinate referece systems of EPSG: 4326. Boundaries of Exclusive Economic Zones are designated based on Marineregions.org[^5].
+Sea surface temperatures used in this analysis are obtained as raster files from the National Oceanic and Atmospheric Agency's (NOAA) 5km Daily Global Satellite Sea Surface Temperature Anomaly v3.1.  Measurements are taken as daily averages over a 5km resolution which are then averaged over a year. This analysis then averages measurements over four years between 2008 and 2012[^3].  Bathymetry (depth) measurements are taken from the General Bathymetric Chart of the Oceans (GEBCO)[^4]. This analysis matches the resolution of depth measurements to the 5 km resolution of sea surface temperatures using bilinear resampling. Both data source files cover the West Coast of the contiguous United States and corresponding state Exclusive Economic Zones, sharing the same extents and coordinate referece systems of EPSG: 4326. Boundaries of Exclusive Economic Zones are designated based on Marineregions.org[^5].
 
 ```{r, echo=FALSE, message=FALSE, results=FALSE}
 
@@ -80,9 +80,9 @@ if(mean(res(depth_cropped) == res(sst_mean_c)) == 1) {
 } else {
     warning("depth and sst raster resolutions do not match")}
 ```
- ## The Analysis
+## The Analysis
 
- Our data is raster maps of the average SST and depths in 5km by 5km grid cells across our focal area (the EEZs off of the West Coast of the contiguous US).  Translating this into calculated suitable areas in each region's EEZ and mapped locations takes a few steps.
+Our data is raster maps of the average SST and depths in 5km by 5km grid cells across our focal area (the EEZs off of the West Coast of the contiguous US).  Translating this into calculated suitable areas in each region's EEZ and mapped locations takes a few steps.
 
  ```{r, echo=FALSE, message=FALSE, results=FALSE}
 # Set example parameters
@@ -93,11 +93,11 @@ depth_min = 0
 depth_max = -70
  ```
 
- ### Step 1: Classify surface temperature and depths based on a species' prefered ranges
+### Step 1: Classify surface temperature and depths based on a species' prefered ranges
 
- We start by simplifing all of the varying temperatures and depths along the West Coast down to just what a given species is concerned about: temperatures and depths where it can survive, and temperatures and depths where it can't.  In the data, this looks like converting temperatures and depths into binary categories: 0 for temperatures or depths outside of the species tolerance range, and 1 for temperatures or depths within the species tolerance range.  We reclassify all our temperatures and depths into those two categories. 
+We start by simplifing all of the varying temperatures and depths along the West Coast down to just what a given species is concerned about: temperatures and depths where it can survive, and temperatures and depths where it can't.  In the data, this looks like converting temperatures and depths into binary categories: 0 for temperatures or depths outside of the species tolerance range, and 1 for temperatures or depths within the species tolerance range.  We reclassify all our temperatures and depths into those two categories. 
 
- ```{r, echo=FALSE, message=FALSE, warning=FALSE}
+```{r, echo=FALSE, message=FALSE, results=FALSE}
 # Categorize suitable temperatures
     sst_rcl <- matrix(c(
        -Inf, temp_min, 0,
@@ -112,13 +112,13 @@ depth_max = -70
         depth_min, Inf, 0
     ), ncol =3, byrow = TRUE)
     depth_zones <- classify(depth_cropped, rcl = depth_rcl)
- ```
+```
 
 ### Step 2.  Use the depth and temperature categories to find suitable areas
 
 Our given species will survive where their temperature and depth tolerance ranges overlap.  In our data, we model this by combining our classified data together, redesignating areas so that only areas where temperature *and* depth are within the species tolerance ranges are classifies as 1.  We then use this combined data to create a mask that wethen apply to our EEZs.  This essentially creates a stencil of the suitable areas-- it hides locations from our future calculations that are not suitable, allowing us to work only with information from suitable locations.  Our maps of suitable locations come directly from where the mask indicates suitable habitat, or in other words, from the open areas in the stencil.
 
-```{r, echo=FALSE, message=FALSE, warning=FALSE}
+```{r, echo=FALSE, message=FALSE, results=FALSE}
 #Create a mask to identify suitable farming areas
     suitable <- c(sst_zones, depth_zones) |> lapp(fun = function(sst, depth) sst*depth)
 
@@ -131,7 +131,7 @@ Our given species will survive where their temperature and depth tolerance range
 
 ### Step 3: Calculate total suitable area in each EEZ 
 Now we can match the areas of the EEZs to the areas indicated as suitable locations.  Note that both the habitat data and data describing the EEZs must be rasters and in the same coordinate reference system (CRS).  We then sum up the total area within each EEZ that falls within the suitable habitat indicated by the mask.
-```{r, echo=FALSE, message=FALSE, warning=FALSE}
+```{r, echo=FALSE, message=FALSE, results=FALSE}
 # Make the crs of EEZ locations match crs of suitable locations
     if (crs(wc_regions) != crs(suitable)){
          sf::st_crs(wc_regions) <- terra::crs(suitable)
@@ -149,7 +149,7 @@ Now we can match the areas of the EEZs to the areas indicated as suitable locati
 ### Step 4: Map our results
 Finally, we create visualization of the information we have calculated.  We map the location and shapes of our focal EEZs, then shade them according to the total suitable area within them.  We then map the particular locations suitable for cultivating our given species in red.
 
-```{r, echo=FALSE, message=FALSE, warning=FALSE}
+```{r, echo=FALSE, message=FALSE, results=FALSE}
  # Map EEZs by total suitable area
     tmap_options(show.messages = FALSE,
                  show.warnings = FALSE)
