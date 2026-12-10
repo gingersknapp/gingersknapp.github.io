@@ -84,7 +84,7 @@ if(mean(res(depth_cropped) == res(sst_mean_c)) == 1) {
 
 Our data is raster maps of the average SST and depths in 5km by 5km grid cells across our focal area (the EEZs off of the West Coast of the contiguous US).  Translating this into calculated suitable areas in each region's EEZ and mapped locations takes a few steps.
 
-```{r, message=FALSE, results=FALSE}
+```{r, message=FALSE, results=FALSE, echo=FALSE}
 # Set example parameters
 species = 'Olympia oyster'
 temp_min = 11
@@ -149,7 +149,7 @@ Now we can match the areas of the EEZs to the areas indicated as suitable locati
 ### Step 4: Map our results
 Finally, we create visualization of the information we have calculated.  We map the location and shapes of our focal EEZs, then shade them according to the total suitable area within them.  We then map the particular locations suitable for cultivating our given species in red.
 
-```{r, message=FALSE, results=FALSE}
+```{r, message=FALSE, results=FALSE, fig.show='hide'}
  # Map EEZs by total suitable area
     tmap_options(show.messages = FALSE,
                  show.warnings = FALSE)
