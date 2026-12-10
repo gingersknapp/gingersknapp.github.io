@@ -214,8 +214,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <ul>
   <li><a href="#what-is-regenerative-aquaculture" id="toc-what-is-regenerative-aquaculture" class="nav-link active" data-scroll-target="#what-is-regenerative-aquaculture">What is Regenerative Aquaculture?</a></li>
   <li><a href="#the-problem" id="toc-the-problem" class="nav-link" data-scroll-target="#the-problem">The Problem</a></li>
-  <li><a href="#the-data" id="toc-the-data" class="nav-link" data-scroll-target="#the-data">The Data</a>
+  <li><a href="#the-data" id="toc-the-data" class="nav-link" data-scroll-target="#the-data">The Data</a></li>
+  <li><a href="#the-analysis" id="toc-the-analysis" class="nav-link" data-scroll-target="#the-analysis">The Analysis</a>
   <ul class="collapse">
+  <li><a href="#step-1-classify-surface-temperature-and-depths-based-on-a-species-prefered-ranges" id="toc-step-1-classify-surface-temperature-and-depths-based-on-a-species-prefered-ranges" class="nav-link" data-scroll-target="#step-1-classify-surface-temperature-and-depths-based-on-a-species-prefered-ranges">Step 1: Classify surface temperature and depths based on a species’ prefered ranges</a></li>
   <li><a href="#step-2.-use-the-depth-and-temperature-categories-to-find-suitable-areas" id="toc-step-2.-use-the-depth-and-temperature-categories-to-find-suitable-areas" class="nav-link" data-scroll-target="#step-2.-use-the-depth-and-temperature-categories-to-find-suitable-areas">Step 2. Use the depth and temperature categories to find suitable areas</a></li>
   <li><a href="#step-3-calculate-total-suitable-area-in-each-eez" id="toc-step-3-calculate-total-suitable-area-in-each-eez" class="nav-link" data-scroll-target="#step-3-calculate-total-suitable-area-in-each-eez">Step 3: Calculate total suitable area in each EEZ</a></li>
   <li><a href="#step-4-map-our-results" id="toc-step-4-map-our-results" class="nav-link" data-scroll-target="#step-4-map-our-results">Step 4: Map our results</a></li>
@@ -250,14 +252,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="the-data" class="level2">
 <h2 class="anchored" data-anchor-id="the-data">The Data</h2>
 <p>Sea surface temperatures used in this analysis are obtained as raster files from the National Oceanic and Atmospheric Agency’s (NOAA) 5km Daily Global Satellite Sea Surface Temperature Anomaly v3.1. Measurements are taken as daily averages over a 5km resolution which are then averaged over a year. This analysis then averages measurements over four years between 2008 and 2012<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a>. Bathymetry (depth) measurements are taken from the General Bathymetric Chart of the Oceans (GEBCO)<a href="#fn4" class="footnote-ref" id="fnref4" role="doc-noteref"><sup>4</sup></a>. This analysis matches the resolution of depth measurements to the 5 km resolution of sea surface temperatures using bilinear resampling. Both data source files cover the West Coast of the contiguous United States and corresponding state Exclusive Economic Zones, sharing the same extents and coordinate referece systems of EPSG: 4326. Boundaries of Exclusive Economic Zones are designated based on Marineregions.org<a href="#fn5" class="footnote-ref" id="fnref5" role="doc-noteref"><sup>5</sup></a>.</p>
-<p>## The Analysis</p>
+</section>
+<section id="the-analysis" class="level2">
+<h2 class="anchored" data-anchor-id="the-analysis">The Analysis</h2>
 <p>Our data is raster maps of the average SST and depths in 5km by 5km grid cells across our focal area (the EEZs off of the West Coast of the contiguous US). Translating this into calculated suitable areas in each region’s EEZ and mapped locations takes a few steps.</p>
-<p>::: {.cell}</p>
-<p>:::</p>
-<p>### Step 1: Classify surface temperature and depths based on a species’ prefered ranges</p>
+<section id="step-1-classify-surface-temperature-and-depths-based-on-a-species-prefered-ranges" class="level3">
+<h3 class="anchored" data-anchor-id="step-1-classify-surface-temperature-and-depths-based-on-a-species-prefered-ranges">Step 1: Classify surface temperature and depths based on a species’ prefered ranges</h3>
 <p>We start by simplifing all of the varying temperatures and depths along the West Coast down to just what a given species is concerned about: temperatures and depths where it can survive, and temperatures and depths where it can’t. In the data, this looks like converting temperatures and depths into binary categories: 0 for temperatures or depths outside of the species tolerance range, and 1 for temperatures or depths within the species tolerance range. We reclassify all our temperatures and depths into those two categories.</p>
-<p>::: {.cell}</p>
-<p>:::</p>
+</section>
 <section id="step-2.-use-the-depth-and-temperature-categories-to-find-suitable-areas" class="level3">
 <h3 class="anchored" data-anchor-id="step-2.-use-the-depth-and-temperature-categories-to-find-suitable-areas">Step 2. Use the depth and temperature categories to find suitable areas</h3>
 <p>Our given species will survive where their temperature and depth tolerance ranges overlap. In our data, we model this by combining our classified data together, redesignating areas so that only areas where temperature <em>and</em> depth are within the species tolerance ranges are classifies as 1. We then use this combined data to create a mask that wethen apply to our EEZs. This essentially creates a stencil of the suitable areas– it hides locations from our future calculations that are not suitable, allowing us to work only with information from suitable locations. Our maps of suitable locations come directly from where the mask indicates suitable habitat, or in other words, from the open areas in the stencil.</p>
